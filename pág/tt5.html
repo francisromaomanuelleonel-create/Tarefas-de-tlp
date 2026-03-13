@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Home - Trimestres</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#111,#2c2c2c);
+color:rgb(5, 5, 5);
+text-align:center;
+}
+
+
+header{
+background:#000;
+padding:20px;
+border-bottom:4px solid #ffcc00;
+}
+
+header a{
+text-decoration:none;
+background:#c1121f;
+color:white;
+padding:10px 30px;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+header a:hover{
+background:#ffcc00;
+color:black;
+}
+
+ 
+
+h1{
+margin:40px 0;
+color:#ffcc00;
+letter-spacing:2px;
+}
+ 
+
+.info{
+width:350px;
+margin:0 auto 40px auto;
+padding:20px;
+border:3px solid #ffcc00;
+border-radius:12px;
+background:#111;
+line-height:30px;
+font-weight:bold;
+box-shadow:0 0 15px rgba(255,204,0,0.4);
+}
+  
+ 
+      main {
+      padding: 80px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .trim{
+      background: #ffffff;
+      max-width: 800px;
+      width: 100%;
+      padding: 50px 40px;
+      border-radius: 25px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      text-align: justify;
+    }
+
+    .trim h2 {
+      font-size: 30px;
+      color: #b45309;
+      margin-bottom: 30px;
+    }
+ 
+     .cards {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+            background: white;
+        }
+
+        .card {
+            width: 30%;
+           
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+
+.cardi {
+           
+            width: 100%;
+            height: 460px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+}
+
+         
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+       
+        .conteudo {
+            display: flex;
+            gap: 20px;
+            padding: 40px 20px;
+            justify-content: center;
+        }
+
+        .box-texto {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            width: 50%;
+        }
+
+        .box-texto h2 {
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+
+
+        footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+  
+
+.secao-moderna {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+ 
+.secao-moderna h2 {
+  color: #2b404a;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.secao-moderna h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 50%;
+  height: 3px;
+  background: #404649;
+  transition: 0.4s;
+}
+
+.secao-moderna h2:hover::after {
+  width: 100%;
+}
+.titulo {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0f172a;
+    }
+
+ 
+
+    .listas {
+      margin-bottom: 50px;
+      background: #575d26;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .listas:hover {
+      margin-bottom: 70px;
+      background: #763e10;
+      color: #222323;
+      padding: 40px;
+      border-radius: 52px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .listas h2 {
+      color: #ffef14;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      margin-left: 25px;
+      margin-bottom: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      color: #0f172a;
+      list-style: square;
+    }
+
+    ol {
+      margin-left: 25px;
+    }
+
+    ol li {
+      margin-bottom: 8px;
+      color: #0f172a;
+      font-weight: 500;
+    }
+ 
+
+    .tabelas {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .tabelas:hover { 
+      margin-bottom: 90px;
+      background: #8f4723;
+      color: #232b31;
+      padding: 40px;
+      border-radius: 52px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+    }
+
+     
+    .tabelas h2 {
+      color: #131516;
+      margin-bottom: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+
+    th {
+      background: #c79202;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+    }
+
+    td {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #fdf3ba;
+      color: #0f172a;
+    }
+
+    tr:nth-child(even) {
+      background: #f1f5f9;
+    }
+
+    caption {
+      margin-bottom: 10px;
+      font-weight: bold;
+      color: #0f172a;
+    }
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="../index.html">INÍCIO</a>
+<a href="trimestre1.html">Iº TRIMESTRE</a>
+<a href="trimestre2.html">IIº TRIMESTRE</a>
+<a href="trimestre3.html">IIIº TRIMESTRE</a>
+</header>
+
+
+  <main>
+    <div class="trim">
+     <center><h1>O CSS</h1><br></center>
+    
+    <p><strong>1. O que é CSS?</strong></p><br>
+    <p>CSS significa Cascading Style Sheets (Folhas de Estilo em Cascata).
+O CSS é uma linguagem usada para dar estilo às páginas Web criadas com HTML.
+Enquanto o HTML serve para estruturar o conteúdo (textos, imagens, botões),
+ o CSS é responsável pela aparência visual da página.</p><br>
+
+  <p><strong>Exemplos do que o CSS faz:</strong></p><br>
+    <p>• Mudar cores dos textos;<br>
+• Alterar o tamanho das letras;<br>
+• Definir cores de fundo;<br>
+• Posicionar elementos na página.</p><br>
+
+  <p><strong>2. Importância do CSS no Desenvolvimento Web <br> <br> 
+    O CSS é muito importante porque:</strong></p><br>
+    <p>• Melhora a aparência dos sites, tornando-os mais bonitos 
+      e organizados;<br>
+• Facilita a leitura do conteúdo;<br>
+• Permite a separação entre conteúdo e design: o HTML → conteúdo
+o CSS → aparência<br>
+• Ajuda a manter e actualizar os sites com mais facilidade;<br>
+• Garante uma melhor experiência do utilizad</p><br>
+
+ <p><strong>3. Tipos de Folhas de Estilo CSS <br> <br> 
+  Existem três formas principais de aplicar CSS em uma página HTML: <br> <br>
+3.1 CSS Inline</strong></p><br>
+    <p>O CSS inline é aplicado directamente dentro da tag HTML.
+Exemplo:
+<"p style="color: blue;">"Este texto é azul<"/p></p><br>
+<p>
+  Características: <br>
+• É simples e rápido;<br>
+• Serve para pequenas alterações;<br>
+• Não é recomendado para páginas grandes<br>
+</p>
+
+ <p><strong>3.2 CSS Interna (Internal CSS) <br> <br> 
+ <p>
+  O CSS interno é escrito dentro da própria página HTML, 
+  usando a tag <!style>. <br>
+Exemplo: <br>
+<"style><br>
+ p {<br>
+ color: green;<br>
+ }<br>
+</"style><br>
+ </p><br>
+
+ <p>
+  Características:<br>
+• Organiza melhor o código que o CSS inline;<br>
+• Aplica estilo a vários elementos ao mesmo tempo;<br>
+• É usado quando o estilo é apenas para uma página<br>
+ </p>
+    
+
+    </div>
+  </main>
+
+  <main>
+    <div class="trim">
+     <div class="ab">
+    <h1 style="color: #316ac5;">SINTAXE BÁSICA DO CSS E SELETORES</h1><br>
+
+    <p><strong>1. Sintaxe Básica do CSS</strong></p><br>
+
+    <p>
+      O CSS é escrito através de regras de estilo.
+      Cada regra é composta por um seletor e um bloco de declarações.
+      O seletor indica qual elemento HTML será estilizado,
+      enquanto as declarações definem como esse elemento irá aparecer.
+    </p><br>
+
+    <p><strong>Estrutura básica de uma regra CSS:</strong></p><br>
+
+    <p>
+      seletor { <br>
+      &nbsp;&nbsp;propriedade: valor; <br>
+      }
+    </p><br>
+
+    <p>
+      Exemplos do que compõe a sintaxe do CSS:<br>
+      • Seletor – escolhe o elemento HTML;<br>
+      • Propriedade – define o que será alterado;<br>
+      • Valor – indica como será a alteração;<br>
+      • Cada declaração termina com ponto e vírgula (;).<br>
+    </p><br>
+  </div><br>
+
+  <div class="ab">
+    <p><strong>2. Seletores Simples em CSS <br><br>
+      Os seletores são usados para indicar quais elementos HTML receberão estilo.
+      Os principais seletores simples são:</strong>
+    </p><br>
+
+    <p>
+      • Seletor de elemento (tag): seleciona elementos pelo nome da tag;<br>
+      • Seletor de classe: seleciona elementos que possuem uma classe específica;<br>
+      • Seletor de ID: seleciona um elemento com identificador único;<br>
+      • Seletor universal: seleciona todos os elementos da página.<br>
+    </p><br>
+  </div><br>
+
+  <div class="ab">
+    <p><strong>3. Tipos de Seletores Simples <br><br>
+      3.1 Seletor de Elemento</strong>
+    </p><br>
+
+    <p>
+      O seletor de elemento utiliza o nome da tag HTML
+      e aplica o estilo a todos os elementos desse tipo.
+      <br><br>
+      Exemplo:
+    </p>
+
+    <p>
+      p { <br>
+      &nbsp;&nbsp;color: blue; <br>
+      }
+    </p><br>
+
+    <p>
+      Características:<br>
+      • Aplica o estilo a todas as tags iguais;<br>
+      • É simples e muito utilizado;<br>
+      • Possui baixa prioridade em relação a classes e IDs.<br>
+    </p><br>
+  </div><br>
+
+  <div class="ab">
+    <p><strong>3.2 Seletor de Classe</strong></p><br>
+
+    <p>
+      O seletor de classe é identificado por um ponto (.)
+      e permite aplicar estilos a vários elementos diferentes.
+      <br><br>
+      Exemplo:
+    </p>
+
+    <p>
+      .texto { <br>
+      &nbsp;&nbsp;font-size: 18px; <br>
+      }
+    </p><br>
+
+    <p>
+      Características:<br>
+      • Pode ser reutilizado em vários elementos;<br>
+      • Usa o ponto (.) antes do nome;<br>
+      • É muito comum no desenvolvimento web.<br>
+    </p><br>
+  </div><br>
+      <div class="ab">
+    <p><strong>3.3 Seletor de ID</strong></p><br>
+
+    <p>
+      O seletor de ID utiliza o símbolo # e identifica
+      um único elemento na página HTML.
+      <br><br>
+      Exemplo:
+    </p>
+
+    <p>
+      #principal { <br>
+      &nbsp;&nbsp;background-color: lightgray; <br>
+      }
+    </p><br>
+
+    <p>
+      Características:<br>
+      • Deve ser único na página;<br>
+      • Usa o símbolo #;<br>
+      • Possui maior prioridade que classes e elementos.<br>
+    </p><br>
+  </div>
+    </div>
+  </main>
+
+  <section class="cards">
+    <div >
+        <img src="../files/616826849_1671342261128655_8026825650609518439_n.jpg" class="cardi"> 
+        
+      </div>
+
+    <div  >
+        <img src="../files/616227972_1671342214461993_6898149563198532956_n.jpg"  class="cardi">
+         
+      </div>
+<div  >
+        <img src="../files/615790680_1671342204461994_6739845663171793372_n.jpg"  class="cardi">
+         
+      </div>
+    
+</section>
+
+<section class="conteudo">
+    <div class="box-texto">
+      
+
+    Lista do serviço 
+    <br><br>
+Montagem 100 mil aparelho de 12 
+<br><br>
+Montagem 40 mil aparelho de 18 e 24
+<br><br>
+Manutenção 10 mil    
+    </p>
+    </div>
+</section>
+
+<main>
+
+  <div class="titulo">
+    <h1> </h1>
+  </div>
+
+  
+  <section class="listas">
+    <h2>Preços dos serviços </h2>
+    <ul>
+      <li>Montagem 25 mil aparelho de de 9 </li>
+      <li>Montagem 30 mil aparelho de 18 e 24</li>
+      <li>Manutenção 7 mil</li>
+    </ul>
+
+    <h2>Formas de pagamentos</h2>
+    <ol>
+      <li>1ª prestação</li>
+      <li>2ª prestação</li>
+      <li>3ª prestação</li>
+    </ol>
+  </section>
+
+ 
+  <section class="tabelas">
+    <h2>Tabela Simples</h2>
+    <table>
+      <caption>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloribus, magnam? Magni, quam, explicabo rerum quos incidunt magnam quibusdam qui, ratione corporis numquam dolor
+         asperiores quod. Amet beatae odit itaque facere.</caption>
+      <tr>
+        <th>Nome</th>
+        <th>Disciplina</th>
+        <th>Nota</th>
+      </tr>
+      <tr>
+        <td>José</td>
+        <td>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda, iste esse nihil inventore, incidunt cum accusamus reprehenderit doloremque, laborum eius quae nesciunt 
+          repudiandae illo nobis. Ullam amet dicta autem enim?</td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>Gomes Manuel</td>
+        <td>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, neque reprehenderit! Ducimus obcaecati, laborum iste, fuga eveniet aut ab dolorum natus repellendus aliquam non. 
+          Quisquam dicta id accusantium corporis unde?</td>
+        <td>16</td>
+      </tr>
+    </table>
+
+    <h2>Tabela Mesclada</h2>
+    <table>
+      <caption>Horário Escolar</caption>
+      <tr>
+        <th>Dia</th>
+        <th colspan="2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi distinctio error eligendi eaque. Doloremque harum illum atque distinctio fuga consequatur quidem perferendis repellendus nulla c
+          ulpa fugiat, non dicta corrupti blanditiis?</th>
+      </tr>
+      <tr>
+        <td rowspan="2">Segunda</td>
+        <td>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo quisquam porro esse, possimus voluptates corrupti? Et, quia optio? Enim labore ea aliquam possimus 
+          laudantium culpa ullam iste tempora, voluptas asperiores.</td>
+        <td>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex quia atque quos assumenda laudantium dolores quaerat mollitia cum neque. Itaque maiores in
+           excepturi cum consequatur esse illum quidem tempore? Rem.</td>
+      </tr>
+      <tr>
+        <td colspan="2">TLP</td>
+      </tr>
+    </table>
+  </section>
+
+</main>
+
+
+<footer>
+    <p>© TLP 2026 -MARIA CABITA</p>
+</footer>
+
+
+  
+</body>
+</html>
